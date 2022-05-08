@@ -42,8 +42,8 @@
 7. loadData : 파일을 읽어오기
 8. saveData : 파일에 저장
 9. searchDate : 날짜 검색
-10. currentTime  : 현재 시간 불러오는 함수
-11. calDue : 남은 기한 불러오는 함수
+10. currentTime  : 현재 시간 불러오는 함수 (당일 일정만)
+11. calDue : 남은 시간 불러오는 함수 (당일 일정만)
 
 ## 6. 그 외 필요한 정보
 
