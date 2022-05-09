@@ -5,7 +5,7 @@
 
 
 ### 목차
-#### 0. [Home](https://github.com/Today-s-ToDoList/ToDoList/wiki)
+### 0. [Home](https://github.com/Today-s-ToDoList/ToDoList/wiki)
 
 ### 1. 프로젝트 주제
 - [프로젝트 주제](https://github.com/Today-s-ToDoList/ToDoList/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%A3%BC%EC%A0%9C)
