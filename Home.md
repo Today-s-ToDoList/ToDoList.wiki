@@ -11,38 +11,16 @@
 - [프로젝트 주제](https://github.com/Today-s-ToDoList/ToDoList/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%A3%BC%EC%A0%9C)
 
 ### 2. 프로젝트 소개
-- [프로젝트 소개](#2.-프로젝트-소개)
-- 당일 일정을 적고 관리할 수 있는 프로그램
-
+- [프로젝트 소개](https://github.com/Today-s-ToDoList/ToDoList/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%86%8C%EA%B0%9C)
 
 ### 3. 개발환경 및 언어
-- [개발환경 및 언어](#4.-개발환경-및-언어)
-- Visual Studio Code / C언어
+- [개발환경 및 언어](https://github.com/Today-s-ToDoList/ToDoList/wiki/%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD-%EB%B0%8F-%EC%96%B8%EC%96%B4)
 
 ### 4. 각 함수 담당자 및 개발 일정
-- [각 함수 담당자 및 개발 일정](#6.-각-함수-담당자-및-개발-일정)
-1. 각 함수 담당자
->  22100478 윤은서 : 일정추가/일정수정 & 파일 불러오기 , 현재 시간 + 남은 시간 계산
-
->  22100493 이다정 : 일정삭제/일정읽기 & 파일 저장하기 , 날짜 검색함수, 메뉴
-2. 개발 일정
-> 9주차 : 프로젝트 구상 및 주제 선정, 역할 분담, 함수 설계, Github Repo에 README.md 파일 작성
-
-> 10주차 : git 버전 관리, 데이터 구조체 및 함수 구현, 함수 설명, 최종 WIKI 작성
+- [각 함수 담당자 및 개발 일정](https://github.com/Today-s-ToDoList/ToDoList/wiki/%ED%95%A8%EC%88%98-%EB%8B%B4%EB%8B%B9%EC%9E%90-%EB%B0%8F-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A0%95)
 
 ### 5. 각 함수에 대한 설명
-- [각 함수에 대한 설명](#7.-각-함수에-대한-설명)
-1. 구조체 : ToDoList (일정이름, 일정 시간, 중요도)
-2. menu : 아래 함수들을 메뉴로 출력하는 함수
-3. createToDo : 일정 추가 (일정이름, 일정 시간, 중요도(1-3), 완료여부)
-4. readToDo : 일정 목록 show (미완료 일정-중요도!=0 & 완료 일정 출력-중요도 0)
-5. updateToDo : 일정 수정 
-6. deleteToDo : 완료된 일정 체크(삭제)  : 완료된 일정의 중요도 0으로 설정
-7. loadData : 파일을 읽어오기
-8. saveData : 파일에 저장
-9. searchDate : 날짜 검색
-10. currentTime  : 현재 시간 불러오는 함수 (당일 일정만)
-11. calDue : 남은 시간 불러오는 함수 (당일 일정만)
+- [각 함수에 대한 설명](https://github.com/Today-s-ToDoList/ToDoList/wiki/%ED%95%A8%EC%88%98%EC%97%90-%EB%8C%80%ED%95%9C-%EC%84%A4%EB%AA%85)
 
 ### 6. Who Are We
  1. 22100478 윤은서
