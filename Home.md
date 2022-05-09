@@ -22,7 +22,7 @@
 #### 5. 각 함수에 대한 설명
 - [각 함수에 대한 설명](https://github.com/Today-s-ToDoList/ToDoList/wiki/%ED%95%A8%EC%88%98%EC%97%90-%EB%8C%80%ED%95%9C-%EC%84%A4%EB%AA%85)
 
-#### 6. Who Are We
+### Who Are We
  1. 22100478 윤은서
  2. 22100493 이다정
 
